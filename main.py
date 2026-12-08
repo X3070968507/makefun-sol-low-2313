@@ -3,8 +3,8 @@
 import os
 
 PREDICTION = (
-    "$55.86 is where SOL bottoms in the next 24 hours: rallies keep "
-    "stalling under $62, so sellers will sweep the recent lows once more."
+    "$55.41 will be SOL's 24-hour low: after failing to reclaim $62.23, "
+    "sellers target the Dec 6 $56.49 shelf and force one liquidation wick through it."
 )
 
 
